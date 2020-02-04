@@ -6,7 +6,7 @@ and pull requests.
 
 ## Drupal 8
 
-If you want to help get OG released, please check the open issues for the Drupal 8 version and the open pull requests, especially the ones that are marked as alpha blockers.
+If you want to help get OG released, please check the open issues for the Drupal 8 version and the open pull requests, especially the ones that are marked as beta blockers.
 
 - [open issues](https://github.com/gizra/og/issues?q=is%3Aissue+is%3Aopen+label%3A%22Drupal+8%22)
 - [pull requests](https://github.com/Gizra/og/pulls?q=is%3Apr+is%3Aopen+label%3A"Drupal+8")
